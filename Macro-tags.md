@@ -30,3 +30,4 @@ Showing the whole macro name at the top won't be scalable, this to move to somet
  - general
  - textbooks
  - work
+ - Conferences
