@@ -24,6 +24,18 @@ The interface should show available macros with a tab at the top of the UI. Tabb
 
 Showing the whole macro name at the top won't be scalable, this to move to something that automatically resizes.
 
+### Config Macros:
+
+We should have [configurable functionality](https://github.com/GiantsLoveDeathMetal/foolscap/issues/179) for Macro Tags. The example below shows the ordering of the tabs and the style of sorting the notes.
+
+```yaml
+ordering:
+  general: 1
+meetups:
+  sorting=date_created
+general:
+  sorting=frequency
+```
 
 ### Example Macros:
 
