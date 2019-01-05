@@ -20,7 +20,7 @@ The config file which should be introduced in the future should have the set def
 
 The interface should show available macro books with a tab at the top of the UI. Tabbing through these macros should be done with `ctrl+arrow_key`.
 
- - Showing the whole macro book name at the top won't be scalable, this to move to something that automatically resizes. (eventually)
+ - Showing the whole macro book name at the top won't be scalable, this to move to something that automatically resizes. (eventually) We should just have a max display depending on console size, and loop once cursor is at the end of display.
 
 ### Config Macros:
 
